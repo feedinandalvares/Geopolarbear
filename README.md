@@ -1,4 +1,4 @@
-# Geopolar Bear
+# Geopolarbear
 
 Polar Bear Photo & Video Tracker: reads location data from photo and video metadata, and uses AI to estimate the location when no GPS data is available.
 
