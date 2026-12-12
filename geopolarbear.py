@@ -250,7 +250,7 @@ def banner():
 
     lines.append("")
     lines.append(center(c("ice", BOLD + "G E O P O L A R   B E A R" + RST), w))
-    lines.append(center(c("muted", "v1.6  ·  Polar Bear Photo & Video Tracker"), w))
+    lines.append(center(c("muted", "v1.0  ·  Polar Bear Photo & Video Tracker"), w))
     lines.append(center(c("line", "────────────────────────"), w))
     lines.append(center(c("muted", "by ") + c("text", "Ferdinand Alvares"), w))
     lines.append(center(c("muted", "contact: ") + c("cyan", CONTACT), w))
