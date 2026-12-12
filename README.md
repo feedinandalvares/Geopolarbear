@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/banner.svg" alt="Geopolarbear banner" width="100%">
+<img src="docs/hero.svg" alt="Geopolarbear banner" width="100%">
 
 ![version](https://img.shields.io/badge/version-1.0-7cc4ec?style=for-the-badge)
 ![python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -114,7 +114,7 @@ MIT. See [LICENSE](LICENSE).
 
 <div align="center">
 
-<img src="docs/banner.svg" alt="" width="60%">
+<img src="docs/hero.svg" alt="" width="60%">
 
 Made by **Ferdinand Alvares** · feedinandalvares@gmail.com
 
