@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2640" viewBox="0 0 1200 2640">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4fcff"/>
+      <stop offset="40%" stop-color="#cdeeff"/>
+      <stop offset="100%" stop-color="#8fd0f2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.92"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="2640" rx="32" fill="url(#sky)"/>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="90" cy="70" r="5"/><circle cx="260" cy="40" r="3"/>
+    <circle cx="420" cy="90" r="4"/><circle cx="760" cy="50" r="5"/>
+    <circle cx="960" cy="95" r="3"/><circle cx="1100" cy="45" r="4"/>
+    <circle cx="180" cy="1200" r="2"/><circle cx="1040" cy="1300" r="2"/>
+    <circle cx="150" cy="2050" r="2"/><circle cx="1060" cy="2150" r="2"/>
+  </g>
+
+  <!-- Header -->
+  <text x="600" y="150" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="96" font-weight="700" fill="#1b3a5c" letter-spacing="8">GEOPOLARBEAR</text>
+  <text x="600" y="205" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="30" fill="#2d5f85">Polar Bear Photo &amp; Video Tracker</text>
+  <text x="600" y="255" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#2d5f85">Read location data from photo and video metadata.</text>
+  <text x="600" y="285" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#2d5f85">Let AI estimate the location when GPS is missing.</text>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#ffffff" letter-spacing="2" text-anchor="middle">
+    <rect x="280" y="315" width="200" height="36" rx="8" fill="#1b3a5c"/><text x="380" y="339">VERSION 1.0</text>
+    <rect x="500" y="315" width="200" height="36" rx="8" fill="#1b3a5c"/><text x="600" y="339">PYTHON 3.10+</text>
+    <rect x="720" y="315" width="200" height="36" rx="8" fill="#1b3a5c"/><text x="820" y="339">TERMUX</text>
+    <rect x="940" y="315" width="180" height="36" rx="8" fill="#1b3a5c"/><text x="1030" y="339">MIT LICENSE</text>
+  </g>
+
+  <!-- Features -->
+  <text x="80" y="420" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">Features</text>
+  <line x1="80" y1="436" x2="1120" y2="436" stroke="#7cc4ec" stroke-width="2"/>
+
+  <rect x="80" y="460" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="115" y="504" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">GPS extraction</text>
+  <text x="115" y="542" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">Coordinates, altitude, time, camera from EXIF</text>
+
+  <rect x="620" y="460" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="655" y="504" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">Video support</text>
+  <text x="655" y="542" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">MP4, MOV, 3GP, MKV, WebM + 3 frames if no GPS</text>
+
+  <rect x="80" y="590" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="115" y="634" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">AI OSINT mode</text>
+  <text x="115" y="672" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">Gemini estimates location from visual clues</text>
+
+  <rect x="620" y="590" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="655" y="634" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">Map verification</text>
+  <text x="655" y="672" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">Google Maps or OpenStreetMap (free, no key)</text>
+
+  <rect x="80" y="720" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="115" y="764" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">Clear labels</text>
+  <text x="115" y="802" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">Location for landmarks, Area for city centres</text>
+
+  <rect x="620" y="720" width="500" height="110" rx="18" fill="url(#card)"/>
+  <text x="655" y="764" font-family="Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1b3a5c">Two languages</text>
+  <text x="655" y="802" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#2d5f85">Bahasa Indonesia and English</text>
+
+  <!-- Installation -->
+  <text x="80" y="880" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">Installation on Termux</text>
+  <line x1="80" y1="896" x2="1120" y2="896" stroke="#7cc4ec" stroke-width="2"/>
+
+  <rect x="80" y="910" width="1040" height="460" rx="18" fill="#1b3a5c"/>
+  <g font-family="Courier New, monospace" font-size="20" fill="#e8f7ff">
+    <text x="110" y="945" fill="#7cc4ec"># 1. Install system packages</text>
+    <text x="110" y="975">pkg update -y &amp;&amp; pkg upgrade -y</text>
+    <text x="110" y="1005">pkg install python git ffmpeg libheif -y</text>
+    <text x="110" y="1035" fill="#7cc4ec"># 2. Clone the repo</text>
+    <text x="110" y="1065">cd ~</text>
+    <text x="110" y="1095">git clone https://github.com/feedinandalvares/Geopolarbear.git geopolarbear</text>
+    <text x="110" y="1125">cd geopolarbear</text>
+    <text x="110" y="1155" fill="#7cc4ec"># 3. Install Python dependencies</text>
+    <text x="110" y="1185">pip install -r requirements.txt --break-system-packages</text>
+    <text x="110" y="1215" fill="#7cc4ec"># 4. Create the geo command</text>
+    <text x="110" y="1245">echo 'alias geo="python ~/geopolarbear/geopolarbear.py"' &gt;&gt; ~/.bashrc</text>
+    <text x="110" y="1275">source ~/.bashrc</text>
+    <text x="110" y="1305" fill="#7cc4ec"># 5. Save your Gemini API key (optional)</text>
+    <text x="110" y="1335">echo 'export GEMINI_API_KEY="your_key_here"' &gt;&gt; ~/.bashrc</text>
+  </g>
+
+  <!-- Usage -->
+  <text x="80" y="1425" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">Usage</text>
+  <line x1="80" y1="1441" x2="1120" y2="1441" stroke="#7cc4ec" stroke-width="2"/>
+
+  <rect x="80" y="1460" width="1040" height="190" rx="18" fill="url(#card)"/>
+  <g font-family="Courier New, monospace" font-size="20" fill="#1b3a5c">
+    <text x="110" y="1505">geo                           Interactive mode</text>
+    <text x="110" y="1540">geo --lang en photo.jpg       Scan one photo in English</text>
+    <text x="110" y="1575">geo ~/storage/downloads       Scan a whole folder</text>
+    <text x="110" y="1625" fill="#2d5f85">Type 0 or q to exit interactive mode.</text>
+  </g>
+
+  <!-- How it works -->
+  <text x="80" y="1700" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">How it works</text>
+  <line x1="80" y1="1716" x2="1120" y2="1716" stroke="#7cc4ec" stroke-width="2"/>
+
+  <rect x="80" y="1735" width="1040" height="140" rx="18" fill="#1b3a5c"/>
+  <g font-family="Courier New, monospace" font-size="20" fill="#e8f7ff">
+    <text x="110" y="1780">Photo or video → has GPS?</text>
+    <text x="110" y="1812">   yes → show coordinates + region name</text>
+    <text x="110" y="1844">   no  → send to Gemini → verify on map</text>
+  </g>
+
+  <text x="80" y="1920" font-family="Helvetica, Arial, sans-serif" font-size="20" font-style="italic" fill="#1b3a5c">⚠ Photos and video frames sent to Gemini are processed by Google.</text>
+  <text x="80" y="1950" font-family="Helvetica, Arial, sans-serif" font-size="20" font-style="italic" fill="#1b3a5c">Only analyze images you have permission to use.</text>
+
+  <!-- Troubleshooting -->
+  <text x="80" y="2010" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">Troubleshooting</text>
+  <line x1="80" y1="2026" x2="1120" y2="2026" stroke="#7cc4ec" stroke-width="2"/>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1b3a5c">
+    <text x="80" y="2065"><tspan font-weight="700">geo: command not found</tspan> → run source ~/.bashrc</text>
+    <text x="80" y="2105"><tspan font-weight="700">HEIC support missing</tspan> → pkg install libheif -y</text>
+    <text x="80" y="2145"><tspan font-weight="700">ffmpeg/ffprobe not installed</tspan> → pkg install ffmpeg -y</text>
+    <text x="80" y="2185"><tspan font-weight="700">404 model not found</tspan> → Gemini model retired, update GEMINI_MODELS</text>
+    <text x="80" y="2225"><tspan font-weight="700">401 / 403 from Gemini</tspan> → wrong or inactive key, create a new one</text>
+    <text x="80" y="2265"><tspan font-weight="700">Area label instead of Location</tspan> → landmark missing from map data</text>
+  </g>
+
+  <!-- Security -->
+  <text x="80" y="2320" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">Security</text>
+  <line x1="80" y1="2336" x2="1120" y2="2336" stroke="#7cc4ec" stroke-width="2"/>
+
+  <g font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1b3a5c">
+    <text x="80" y="2375">• Never commit .env files or real API keys.</text>
+    <text x="80" y="2410">• If a key leaks, delete it and create a new one.</text>
+    <text x="80" y="2445">• .gitignore excludes personal photos, videos, and cache files.</text>
+  </g>
+
+  <!-- License -->
+  <text x="80" y="2500" font-family="Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#1b3a5c">License</text>
+  <line x1="80" y1="2516" x2="1120" y2="2516" stroke="#7cc4ec" stroke-width="2"/>
+  <text x="80" y="2555" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1b3a5c">MIT. See LICENSE.</text>
+
+  <!-- Footer -->
+  <text x="600" y="2585" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1b3a5c">Made by Ferdinand Alvares · feedinandalvares@gmail.com</text>
+
+  <!-- Mountains -->
+  <path d="M0 2600 L150 2550 L290 2595 L430 2540 L590 2605 L730 2560 L890 2610 L1040 2550 L1200 2598 L1200 2640 L0 2640Z" fill="#ffffff" fill-opacity="0.55"/>
+  <path d="M0 2622 L200 2600 L380 2624 L600 2598 L820 2626 L1000 2604 L1200 2622 L1200 2640 L0 2640Z" fill="#ffffff" fill-opacity="0.9"/>
+</svg>
