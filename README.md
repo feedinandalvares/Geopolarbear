@@ -112,7 +112,7 @@ Photo or video ──► has GPS? ──► yes ──► show coordinates + reg
 
 <div align="center">
 
-<img src="docs/license.svg" alt="MIT License with signature" width="70%">
+<img src="docs/license-final.png" alt="MIT License with signature" width="70%">
 
 </div>
 
