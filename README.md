@@ -1,20 +1,19 @@
 <div align="center">
 
-# 🐻‍❄️ Geopolarbear
+<img src="docs/banner.svg" alt="Geopolarbear banner" width="100%">
 
-**Polar Bear Photo & Video Tracker**
-
-Read location data from photo and video metadata, and let AI estimate the location when GPS data is missing.
-
-![python](https://img.shields.io/badge/python-3.10%2B-blue?style=for-the-badge&logo=python&logoColor=white)
-![platform](https://img.shields.io/badge/platform-Termux-black?style=for-the-badge&logo=android&logoColor=white)
+![version](https://img.shields.io/badge/version-1.0-7cc4ec?style=for-the-badge)
+![python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![platform](https://img.shields.io/badge/platform-Termux-000000?style=for-the-badge&logo=android&logoColor=white)
 ![license](https://img.shields.io/badge/license-MIT-green?style=for-the-badge)
+
+**Read location data from photo and video metadata, and let AI estimate the location when GPS data is missing.**
 
 </div>
 
 ---
 
-## ✨ Features
+## ❄️ Features
 
 | | Feature | Description |
 |---|---|---|
@@ -114,6 +113,8 @@ Photo or video ──► has GPS? ──► yes ──► show coordinates + reg
 MIT. See [LICENSE](LICENSE).
 
 <div align="center">
+
+<img src="docs/banner.svg" alt="" width="60%">
 
 Made by **Ferdinand Alvares** · feedinandalvares@gmail.com
 
